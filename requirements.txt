@@ -1,0 +1,13 @@
+tensorflow
+
+keras-tuner
+
+pandas
+
+numpy
+
+scikit-learn
+
+jupyter
+
+ipykernel
